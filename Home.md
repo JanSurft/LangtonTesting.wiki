@@ -6,7 +6,7 @@ Man muss also die Terminal.java ersetzen damit das Programm automatisch vom Test
 
 ## Mitmachen
 
-Ja bitte, je mehr testfiles es gibt desto mehr Fälle werden abgedeckt. Fragen im Ilias Thread stellen:
+Ja bitte, je mehr testfiles es gibt desto mehr Fälle werden abgedeckt. Fragen im Ilias [Thread](https://ilias.studium.kit.edu/ilias.php?ref_id=413546&cmdClass=ilobjforumgui&thr_pk=53676&cmd=viewThread&cmdNode=ed:5v&baseClass=ilRepositoryGUI) stellen.
 
 ## Ich will jetzt testen
 
