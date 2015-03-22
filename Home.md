@@ -14,7 +14,7 @@ ECLIPSE:
 
 (6) Starte **Tester.java** mit dem Pfad zu einem test file, der Test müsste jetzt automatisch starten und durchgeführt werden.
 
-## Ich will ein eigene Testdatei schreiben
+## Ich will eine eigene Testdatei schreiben
 
 (1) Öffne einen beliebigen Texteditor
 
