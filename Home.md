@@ -1,3 +1,13 @@
+## Wie funktioniert der Tester?
+
+Das Testumfeld funktioniert, indem die originale Terminal.java mit der Terminal.java des Testumfelds ersetzt wird. Da Unsere Programme lediglich Termnal.printLine(String line) und Terminal.readLine() nutzen, wird in der Test Terminal.java einfach eine virtuelle Texteingabe simuliert.
+
+Man muss also die Terminal.java ersetzen damit das Programm automatisch vom Tester gesteuert werden kann.
+
+## Mitmachen
+
+Ja bitte, je mehr testfiles es gibt desto mehr Fälle werden abgedeckt. Fragen im Ilias Thread stellen:
+
 ## Ich will jetzt testen
 
 ECLIPSE:
